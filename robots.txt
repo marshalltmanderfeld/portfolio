@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://marshalltmanderfeld.github.io/portfolio/sitemap.xml
